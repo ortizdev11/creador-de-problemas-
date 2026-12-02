@@ -1,0 +1,106 @@
+
+/* ========================================
+   COLORES SEMÁNTICOS
+======================================== */
+
+:root {
+    --color-exito: #22C55E;
+    --color-informacion: #38BDF8;
+    --color-advertencia: #FBBF24;
+    --color-error: #f31010;
+
+    --color-principal: #3B82F6;
+    --color-secundario: #A78BFA;
+    --color-acento: #22D3EE;
+}
+
+/* ========================================
+   MODO CLARO
+======================================== */
+
+[data-theme="light"] {
+
+    /* FONDOS */
+    --fondo-principal: #F3F5FA;
+    --fondo-secundario: #E9EDF5;
+    --superficie: #FFFFFF;
+    --superficie-elevada: #FFFFFF;
+    --tarjeta: #FFFFFF;
+
+    /* BORDES */
+    --borde: #D8DFEA;
+    --borde-sutil: #E8ECF3;
+
+    /* TEXTOS */
+    --texto-principal: #172033;
+    --texto-secundario: #59677D;
+    --texto-tenue: #8793A6;
+    --texto-invertido: #FFFFFF;
+
+    /* COLORES DE MARCA */
+    --acento-principal: #2563EB;
+    --acento-hover: #1D4ED8;
+    --acento-secundario: #7C3AED;
+    --acento-cian: #0891B2;
+
+    /* ESTADOS */
+
+    /* EFECTOS */
+    --sombra-tarjeta: 0 2px 8px rgba(23, 32, 51, 0.06);
+    --sombra-elevada: 0 8px 24px rgba(23, 32, 51, 0.10);
+    --navlink-texto: #59677D;
+    --navlink-fondo-hover: #E5ECF8;
+    --navlink-texto-hover: #2563EB;
+
+    --navlink-texto-activo: #DBEAFE;
+    --navlink-fondo-activo: #1D4ED8;
+
+    --navlink-borde-activo: #2563EB;
+
+    --trofeo-color:#B8860B;
+}
+
+/* ========================================
+   MODO OSCURO
+======================================== */
+
+[data-theme="dark"] {
+
+    /* FONDOS */
+    --fondo-principal: #090B10;
+    --fondo-secundario: #10141D;
+    --superficie: #171D29;
+    --superficie-elevada: #202A3A;
+    --tarjeta: #151b27;
+
+    /* BORDES */
+    --borde: #303B4D;
+    --borde-sutil: #252E3D;
+
+    /* TEXTOS */
+    --texto-principal: #F4F7FF;
+    --texto-secundario: #A3AEC2;
+    --texto-tenue: #748198;
+    --texto-invertido: #090B10;
+
+    /* COLORES DE MARCA */
+    --acento-principal: #3B82F6;
+    --acento-hover: #2563EB;
+    --acento-secundario: #A78BFA;
+    --acento-cian: #22D3EE;
+
+    /* EFECTOS */
+    --sombra-tarjeta: 0 2px 8px rgba(0, 0, 0, 0.20);
+    --sombra-elevada: 0 8px 24px rgba(0, 0, 0, 0.35);
+    
+    --navlink-texto: #A3AEC2;
+    --navlink-fondo-hover: #202A3A;
+    --navlink-texto-hover: #F4F7FF;
+
+    --navlink-fondo-activo: #1E3A5F;
+    --navlink-texto-activo: #60A5FA;
+
+    --navlink-borde-activo: #3B82F6;
+
+    --trofeo-color:#FFD700;
+}

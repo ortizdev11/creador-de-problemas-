@@ -1,0 +1,76 @@
+#containerIntro{
+    padding:1em;
+    height:20%
+}
+
+#mostradorDeProblemas{
+    height: 80%;
+}
+
+.containerDificult{
+    cursor:pointer;
+    margin:1em;
+    padding:1.2em;
+    border-radius: 1.2em;
+
+    background-color:var(--tarjeta);
+    box-shadow: var(--sombra-tarjeta);
+
+    transition: transform 0.5s ease-in;
+}
+
+.containerDificult:hover{
+    transform: scale(1.01)
+}
+
+.containerDificult div{
+    display:flex;
+    align-items:center;
+    gap:1em;
+    margin: 0.5em 0.8em;
+}
+
+.Completada{
+    margin-left: auto;
+    color: var(--color-exito);
+    transition: color 0.3s ease;
+}
+
+.Pendiente{
+    margin-left: auto;
+    color: var(--color-error);
+    transition: color 0.3s ease;
+}
+
+/* Estilo de dificultad */
+
+.containerDificult div svg{
+    color: var(--trofeo-color);
+    filter: brightness(1.2) saturate(1.2);
+    width: 1.2em;
+    height: 1.2em;
+}
+
+#concepto{
+    margin:  0.8em ;
+}
+
+.containerDificult h4{
+    margin: 0.5em 0.8em;
+}
+
+.containerDificult button{
+    width:100px;
+    height:30px;
+
+    margin: 0.5em 0.8em;
+    border-radius: 0.5em;
+    border: 1px solid var(--borde);
+
+    background-color: var(--superficie-elevada);
+    color: var(--texto-segundario);
+    box-shadow:var(--sombra-tarjeta);
+
+    cursor:pointer;
+    transition: background-color 0.3s ease, color 0.3s ease;
+}
