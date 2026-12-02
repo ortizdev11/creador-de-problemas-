@@ -11,6 +11,8 @@ node_modules
 dist
 dist-ssr
 *.local
+__pycache__/
+
 
 # Editor directories and files
 .vscode/*
@@ -24,3 +26,9 @@ dist-ssr
 *.njsproj
 *.sln
 *.sw?
+
+db.sqlite3
+
+celerybeat-schedule
+celerybeat-schedule-shm
+celerybeat-schedule-wal

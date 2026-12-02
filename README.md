@@ -1,16 +1,20 @@
-# React + Vite
+# Logiquic
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+De que sirve saber millones de lenguajes si no puedes resolver problemas lógicos.
+esta es una web creador de ejercicios para practicar tu lógica y resolucion de problemas donde no importa el lenguaje de programación. Puedes programar con Python, Java, C++ etc. Aquí el lenguaje es lo de menos. 
 
-Currently, two official plugins are available:
+## Tecnologías utilizadas:
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+- Python(backend)
+- JavaScript( frontend)
+- React(componenetes reutilizables)
+- Html(lenguaje de marcado)
+- Css(cascada)
+- MySql (base de datos)
 
-## React Compiler
+## como usarla:
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+instala todas las independencias, redis, work y mysql un arhivo .ev en el cual pon la contraseña de tu Api de ia, de tu base de datos.
 
-## Expanding the ESLint configuration
-
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## Creador:
+BEOBC 2026 
